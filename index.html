@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Renacidos FC | Oficial 🌌⚽</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --neon-cyan: #00f2ff;
+            --deep-space: #000428;
+            --gold: #ffcc00;
+            --hot-pink: #ff0055;
+            --pro-blue: #001f3f;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--deep-space);
+            background: radial-gradient(circle at top, #001f3f 0%, #000428 100%);
+            color: white;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.3;
+        }
+
+        /* HEADER */
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.95);
+            border-bottom: 5px solid var(--neon-cyan);
+            box-shadow: 0 5px 40px rgba(0, 242, 255, 0.4);
+        }
+
+        .main-icon { font-size: 4em; color: var(--gold); text-shadow: 0 0 30px var(--gold); margin-bottom: 15px; }
+        h1 { font-size: 2.5em; letter-spacing: 5px; text-transform: uppercase; font-weight: 900; }
+        .loc-tag { color: var(--neon-cyan); font-weight: bold; margin-top: 10px; text-transform: uppercase; }
+
+        .container { width: 100%; padding: 30px 15px; }
+
+        /* TARJETAS LARGAS */
+        .art-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-left: 6px solid var(--neon-cyan);
+            padding: 35px 25px;
+            margin-bottom: 45px;
+            border-radius: 5px;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+        }
+
+        h2 { font-size: 1.5em; color: var(--neon-cyan); margin-bottom: 25px; text-transform: uppercase; display: flex; align-items: center; gap: 15px; }
+        p { line-height: 1.8; opacity: 0.9; font-size: 1em; }
+
+        /* GRILLA DE ICONOS */
+        .icon-grid { display: flex; flex-direction: column; gap: 25px; }
+        .icon-box {
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--gold);
+            padding: 35px;
+            text-align: center;
+            border-radius: 15px;
+        }
+        .icon-box i { font-size: 3.5em; color: var(--gold); margin-bottom: 20px; text-shadow: 0 0 20px var(--gold); }
+        .icon-box h3 { font-size: 1.6em; margin-bottom: 10px; }
+        .icon-box p { color: #00ff88; font-size: 0.8em; text-transform: uppercase; font-weight: bold; }
+
+        /* TABLA POSICIONES */
+        .stats { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .stats td, .stats th { padding: 20px; border-bottom: 1px solid rgba(255,255,255,0.1); text-align: left; }
+        .stats th { color: var(--neon-cyan); font-size: 0.9em; text-transform: uppercase; }
+
+        /* BOTONES */
+        .btn {
+            display: flex; align-items: center; justify-content: center;
+            gap: 15px; padding: 22px; border-radius: 12px;
+            text-decoration: none; font-weight: 900;
+            text-transform: uppercase; margin-top: 20px;
+            color: white; font-size: 1em; transition: 0.3s;
+        }
+        .btn-gps { background: #4285F4; border: none; box-shadow: 0 4px 15px rgba(66, 133, 244, 0.4); }
+        .btn-wa { background: #128c7e; }
+
+        footer { padding: 100px 20px; text-align: center; border-top: 4px solid var(--hot-pink); background: #000; }
+    </style>
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <header>
+        <div class="main-icon"><i class="fas fa-futbol"></i></div>
+        <h1>RENACIDOS FC</h1>
+        <p class="loc-tag">Alto Rendimiento | Caaguazú</p>
+    </header>
+
+    <div class="container">
+
+        <div class="art-card">
+            <h2><i class="fas fa-shield-alt"></i> Misión Deportiva</h2>
+            <p>Formación de atletas de élite en Caaguazú. Nuestra estructura desarrolla el máximo potencial físico y técnico de cada jugador.</p>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-crown"></i> Referentes Élite</h2>
+            <div class="icon-grid">
+                <div class="icon-box">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Neymar Jr.</h3>
+                    <p>Habilidad & Creatividad</p>
+                </div>
+                <div class="icon-box">
+                    <i class="fas fa-magic"></i>
+                    <h3>Ronaldinho</h3>
+                    <p>Magia & Dominio</p>
+                </div>
+                <div class="icon-box">
+                    <i class="fas fa-gem"></i>
+                    <h3>Kaká</h3>
+                    <p>Clase & Elegancia</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-trophy"></i> Clasificación</h2>
+            <table class="stats">
+                <thead><tr><th>POS</th><th>CLUB</th><th>PTS</th></tr></thead>
+                <tbody>
+                    <tr style="background: rgba(0, 242, 255, 0.1);"><td>01</td><td><b>RENACIDOS FC</b></td><td>12</td></tr>
+                    <tr><td>02</td><td>INDUSTRIAL 1</td><td>09</td></tr>
+                    <tr><td>03</td><td>CENTRAL FC</td><td>07</td></tr>
+                    <tr><td>04</td><td>METEOROS FC</td><td>06</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-map-marker-alt"></i> Nuestra Cancha</h2>
+            <p style="margin-bottom: 20px;">Sede: <b>GXVQ+WW8, Caaguazú</b>. Zona de influencia cerca de Tecnocentro.</p>
+            <a href="https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIABIhAf_ewcvUXSIzdUSW_oSs4R!2e10!4m2!3m1!1s0x945f3d002899a48d:0xc029cf2bdc52c333" target="_blank" class="btn btn-gps">
+                <i class="fas fa-location-arrow"></i> ABRIR EN GOOGLE MAPS
+            </a>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-id-card"></i> Inscripciones</h2>
+            <a href="https://wa.me/595984596034" target="_blank" class="btn btn-wa">WHATSAPP OFICIAL</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <h2 style="color:var(--gold); justify-content:center;">RENACIDOS FC</h2>
+        <p style="opacity: 0.6; font-size: 0.8em; margin-top:10px;">ZONA TECNOCENTRO | CAAGUAZÚ</p>
+    </footer>
+
+</body>
+  </html>
+  
